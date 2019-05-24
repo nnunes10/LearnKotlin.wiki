@@ -1,4 +1,3 @@
-# Type hierarchy
 
 | Java Types  | Kotlin Types |
 | ------------- | ------------- |
